@@ -1,66 +1,83 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+"use client";
 
-export default function Home() {
-  return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+
+
+
+import React from "react";
+
+
+import AdminLayout from "@/components/admin/AdminLayout";
+
+export default function AdminPage() {
+
+ 
+  return <AdminLayout />;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+// import AppButton from "@/components/ui/AppButton";
+// import { Button, Typography } from "@mui/material";
+// import AppCard from "@/components/ui/AppCard";
+
+// import AppText from "@/components/ui/AppText";
+// export default function Home() {
+//   return (
+//     <AppCard>
+//       <AppText variant="h1"> Advanced mui customization</AppText>
+
+//       <Button>button text</Button>
+
+//       <AppText variant="body1">
+//         this page demonstrateds globle typography
+//       </AppText>
+//       <AppButton>primary button</AppButton>
+
+//       <AppButton variant="soft">soft button</AppButton>
+//     </AppCard>
+//   );
+// }
+
+// import { Button } from "@mui/material";
+
+// import Server from "@/components/server/Server";
+// export default function Home() {
+//   return (
+
+//     <>
+//     <Server/>
+
+//     </>
+
+//   )
+// }
+
+// import Feedback from "@/components/Feedback/Feedback";
+// export default function Home() {
+//   return <Feedback/>;
+// }
+
+// import Table from "@/components/Tables/Table";
+// export default function Home() {
+//   return <Table/>;
+// }
+
+// import Grid from "@/components/Responsive/Grid";
+// export default function Home() {
+//   return <Grid/>;
+// }
+
+// import TextField from "@/components/textfield/TextField";
+// export default function Home() {
+//   return <TextField />;
+// }
